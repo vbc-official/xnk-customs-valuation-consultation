@@ -1,0 +1,17 @@
+{
+  "name": "xnk-customs-valuation-consultation",
+  "displayName": "Chuẩn bị hồ sơ tham vấn giá tính thuế hải quan và chứng minh giá thực",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/xnk-customs-valuation-consultation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị hồ sơ tham vấn giá tính thuế hải quan và chứng minh giá thực - chuẩn bị hồ sơ chứng minh trị giá giao dịch thực tế theo 6 phương pháp xác | AI Skill Xuất nhập khẩu & Hải quan",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill xnk-customs-valuation-consultation cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho xnk-customs-valuation-consultation"
+  ]
+}
